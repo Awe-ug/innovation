@@ -26,6 +26,7 @@
     <!-- 地图界面 -->
     <string name="map_select_title">选择位置</string>
     <string name="confirm_location">确认位置</string>
+    <string name="selected_location">已选位置</string>
     <string name="my_location">我的位置</string>
     <string name="search_hint">搜索地址或地名</string>
 
