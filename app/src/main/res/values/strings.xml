@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">虚拟定位</string>
+
+    <!-- 主界面 -->
+    <string name="current_location">当前位置</string>
+    <string name="latitude">纬度</string>
+    <string name="longitude">经度</string>
+    <string name="start_mock">开始模拟</string>
+    <string name="stop_mock">停止模拟</string>
+    <string name="select_on_map">地图选点</string>
+    <string name="enter_coords">输入坐标</string>
+    <string name="location_search">位置搜索</string>
+    <string name="history">历史记录</string>
+    <string name="route_simulate">路径模拟</string>
+    <string name="settings">设置</string>
+    <string name="service_running">服务运行中</string>
+    <string name="service_stopped">服务已停止</string>
+
+    <!-- 权限相关 -->
+    <string name="need_mock_permission">需要模拟位置权限</string>
+    <string name="mock_permission_desc">请在开发者选项中将本应用设为模拟位置信息应用</string>
+    <string name="go_to_settings">前往设置</string>
+    <string name="permission_granted">权限已获取</string>
+
+    <!-- 地图界面 -->
+    <string name="map_select_title">选择位置</string>
+    <string name="confirm_location">确认位置</string>
+    <string name="my_location">我的位置</string>
+    <string name="search_hint">搜索地址或地名</string>
+
+    <!-- 历史记录 -->
+    <string name="history_title">历史记录</string>
+    <string name="clear_history">清空历史</string>
+    <string name="no_history">暂无历史记录</string>
+
+    <!-- 路径模拟 -->
+    <string name="route_title">路径模拟</string>
+    <string name="add_waypoint">添加途经点</string>
+    <string name="play_route">开始模拟</string>
+    <string name="stop_route">停止模拟</string>
+    <string name="route_speed">移动速度</string>
+    <string name="route_loop">循环播放</string>
+
+    <!-- 摇杆 -->
+    <string name="joystick">摇杆</string>
+    <string name="joystick_enabled">已启用</string>
+    <string name="joystick_disabled">已禁用</string>
+
+    <!-- 设置 -->
+    <string name="settings_title">设置</string>
+    <string name="default_speed">默认移动速度</string>
+    <string name="default_accuracy">默认精度</string>
+    <string name="simulate_network">模拟网络定位</string>
+    <string name="show_notification">显示通知</string>
+    <string name="joystick_opacity">摇杆透明度</string>
+    <string name="joystick_size">摇杆大小</string>
+
+    <!-- 单位 -->
+    <string name="unit_mps">米/秒</string>
+    <string name="unit_kmh">公里/小时</string>
+    <string name="unit_meter">米</string>
+
+    <!-- 提示 -->
+    <string name="hint_coord_input">格式: 纬度,经度</string>
+    <string name="mock_location_notice">本应用使用 Android 原生模拟位置 API，无需 Root 权限。\n请确保在开发者选项中已授权本应用。</string>
+    <string name="disclaimer">免责声明：本应用仅供开发测试使用，请勿用于违法用途。</string>
+</resources>
