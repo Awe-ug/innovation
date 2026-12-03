@@ -11,13 +11,13 @@
         android:layout_height="match_parent">
 
         <com.google.android.gms.maps.MapView
-            android:id="@id/mapView"
+            android:id="@+id/mapView"
             android:layout_width="match_parent"
             android:layout_height="match_parent" />
 
         <!-- 搜索栏 -->
         <LinearLayout
-            android:id="@id/searchBar"
+            android:id="@+id/searchBar"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_margin="16dp"
@@ -27,7 +27,7 @@
             android:elevation="4dp">
 
             <EditText
-                android:id="@id/editSearch"
+                android:id="@+id/editSearch"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
@@ -37,7 +37,7 @@
                 android:padding="8dp" />
 
             <ImageView
-                android:id="@id/btnSearch"
+                android:id="@+id/btnSearch"
                 android:layout_width="40dp"
                 android:layout_height="40dp"
                 android:padding="8dp"
@@ -48,7 +48,7 @@
 
         <!-- 中心标记 -->
         <ImageView
-            android:id="@id/centerMarker"
+            android:id="@+id/centerMarker"
             android:layout_width="48dp"
             android:layout_height="48dp"
             android:layout_gravity="center"
@@ -56,7 +56,7 @@
 
         <!-- 我的位置按钮 -->
         <com.google.android.material.floatingactionbutton.FloatingActionButton
-            android:id="@id/fabMyLocation"
+            android:id="@+id/fabMyLocation"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="bottom|end"
@@ -66,7 +66,7 @@
 
         <!-- 确认面板 -->
         <LinearLayout
-            android:id="@id/confirmPanel"
+            android:id="@+id/confirmPanel"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_gravity="bottom"
@@ -83,7 +83,7 @@
                 android:textColor="@color/colorTextSecondary" />
 
             <TextView
-                android:id="@id/textCoords"
+                android:id="@+id/textCoords"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
@@ -93,7 +93,7 @@
                 android:fontFamily="monospace" />
 
             <com.google.android.material.button.MaterialButton
-                android:id="@id/btnConfirm"
+                android:id="@+id/btnConfirm"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
@@ -106,7 +106,7 @@
 
     <!-- 返回按钮 -->
     <com.google.android.material.button.MaterialButton
-        android:id="@id/btnBack"
+        android:id="@+id/btnBack"
         android:layout_width="48dp"
         android:layout_height="48dp"
         android:layout_margin="16dp"

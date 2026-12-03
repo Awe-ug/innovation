@@ -12,7 +12,7 @@
         android:theme="@style/ThemeOverlay.MaterialComponents.Dark.ActionBar">
 
         <androidx.appcompat.widget.Toolbar
-            android:id="@id/toolbar"
+            android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
             android:background="@color/colorPrimary"
@@ -34,7 +34,7 @@
 
             <!-- 状态卡片 -->
             <com.google.android.material.card.MaterialCardView
-                android:id="@id/statusCard"
+                android:id="@+id/statusCard"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="16dp"
@@ -48,7 +48,7 @@
                     android:padding="16dp">
 
                     <TextView
-                        android:id="@id/statusText"
+                        android:id="@+id/statusText"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="@string/service_stopped"
@@ -57,7 +57,7 @@
                         android:textColor="@color/colorTextSecondary" />
 
                     <TextView
-                        android:id="@id/coordsText"
+                        android:id="@+id/coordsText"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="8dp"
@@ -67,7 +67,7 @@
                         android:fontFamily="monospace" />
 
                     <TextView
-                        android:id="@id/addressText"
+                        android:id="@+id/addressText"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
@@ -82,7 +82,7 @@
 
             <!-- 权限提示 -->
             <com.google.android.material.card.MaterialCardView
-                android:id="@id/permissionCard"
+                android:id="@+id/permissionCard"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="16dp"
@@ -113,7 +113,7 @@
                         android:textColor="@color/colorTextSecondary" />
 
                     <com.google.android.material.button.MaterialButton
-                        android:id="@id/btnOpenSettings"
+                        android:id="@+id/btnOpenSettings"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="12dp"
@@ -132,7 +132,7 @@
                 android:rowCount="3">
 
                 <com.google.android.material.card.MaterialCardView
-                    android:id="@id/cardMapSelect"
+                    android:id="@+id/cardMapSelect"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_columnWeight="1"
@@ -168,7 +168,7 @@
                 </com.google.android.material.card.MaterialCardView>
 
                 <com.google.android.material.card.MaterialCardView
-                    android:id="@id/cardCoords"
+                    android:id="@+id/cardCoords"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_columnWeight="1"
@@ -204,7 +204,7 @@
                 </com.google.android.material.card.MaterialCardView>
 
                 <com.google.android.material.card.MaterialCardView
-                    android:id="@id/cardHistory"
+                    android:id="@+id/cardHistory"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_columnWeight="1"
@@ -240,7 +240,7 @@
                 </com.google.android.material.card.MaterialCardView>
 
                 <com.google.android.material.card.MaterialCardView
-                    android:id="@id/cardRoute"
+                    android:id="@+id/cardRoute"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_columnWeight="1"
@@ -279,7 +279,7 @@
 
             <!-- 开始/停止按钮 -->
             <com.google.android.material.button.MaterialButton
-                android:id="@id/btnToggleMock"
+                android:id="@+id/btnToggleMock"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="24dp"

@@ -17,7 +17,7 @@
         android:padding="12dp">
 
         <TextView
-            android:id="@id/textName"
+            android:id="@+id/textName"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:textSize="16sp"
@@ -27,7 +27,7 @@
             android:ellipsize="end" />
 
         <TextView
-            android:id="@id/textCoords"
+            android:id="@+id/textCoords"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="4dp"
@@ -36,7 +36,7 @@
             android:textColor="@color/colorPrimary" />
 
         <TextView
-            android:id="@id/textAddress"
+            android:id="@+id/textAddress"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="2dp"

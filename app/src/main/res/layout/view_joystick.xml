@@ -6,7 +6,7 @@
 
     <!-- 外圈 -->
     <View
-        android:id="@id/mainCircle"
+        android:id="@+id/mainCircle"
         android:layout_width="200dp"
         android:layout_height="200dp"
         android:layout_gravity="center"
@@ -22,7 +22,7 @@
 
     <!-- Handle -->
     <View
-        android:id="@id/handleCircle"
+        android:id="@+id/handleCircle"
         android:layout_width="80dp"
         android:layout_height="80dp"
         android:layout_gravity="center"
@@ -30,7 +30,7 @@
 
     <!-- 速度显示 -->
     <TextView
-        android:id="@id/textSpeed"
+        android:id="@+id/textSpeed"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="bottom|center_horizontal"
