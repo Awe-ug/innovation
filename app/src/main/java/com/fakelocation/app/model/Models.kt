@@ -1,4 +1,7 @@
 package com.fakelocation.app.model
+import kotlin.math.atan2
+import kotlin.math.cos
+import kotlin.math.sin
 
 /**
  * 位置数据模型
@@ -31,13 +34,28 @@ data class LocationData(
      * 计算到另一个位置的方位角（度）
      */
     fun bearingTo(other: LocationData): Float {
-        val results = FloatArray(2)
-        android.location.Location.bearingBetween(
+        return bearingBetween(
             this.latitude, this.longitude,
-            other.latitude, other.longitude,
-            results
+            other.latitude, other.longitude
         )
-        return results[0]
+    }
+
+    companion object {
+        /**
+         * 静态计算方位角（度），范围 0-360
+         */
+        fun bearingBetween(
+            lat1: Double, lng1: Double,
+            lat2: Double, lng2: Double
+        ): Float {
+            val lat1Rad = Math.toRadians(lat1)
+            val lat2Rad = Math.toRadians(lat2)
+            val dLngRad = Math.toRadians(lng2 - lng1)
+            val y = sin(dLngRad) * cos(lat2Rad)
+            val x = cos(lat1Rad) * sin(lat2Rad) - sin(lat1Rad) * cos(lat2Rad) * cos(dLngRad)
+            val bearing = Math.toDegrees(atan2(y, x))
+            return ((bearing + 360) % 360).toFloat()
+        }
     }
 }
 

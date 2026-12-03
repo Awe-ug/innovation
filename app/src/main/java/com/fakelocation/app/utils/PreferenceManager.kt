@@ -34,7 +34,7 @@ class PreferenceManager(context: Context) {
     fun getLastLocation(): LocationData? {
         val json = prefs.getString(KEY_LAST_LOCATION, null) ?: return null
         return try {
-            LocationData.fromJson(json)
+            locationDataFromJson(json)
         } catch (e: Exception) {
             null
         }
@@ -67,7 +67,7 @@ class PreferenceManager(context: Context) {
             val jsonArray = JSONArray(json)
             val list = mutableListOf<LocationData>()
             for (i in 0 until jsonArray.length()) {
-                list.add(LocationData.fromJson(jsonArray.getJSONObject(i).toString()))
+                list.add(locationDataFromJson(jsonArray.getJSONObject(i).toString()))
             }
             list
         } catch (e: Exception) {
@@ -145,7 +145,7 @@ fun LocationData.toJson(): String {
     }.toString()
 }
 
-fun LocationData.Companion.fromJson(json: String): LocationData {
+fun locationDataFromJson(json: String): LocationData {
     val obj = JSONObject(json)
     return LocationData(
         latitude = obj.getDouble("latitude"),
