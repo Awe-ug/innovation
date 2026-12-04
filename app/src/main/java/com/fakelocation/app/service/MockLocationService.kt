@@ -152,13 +152,8 @@ class MockLocationService : Service() {
             "虚拟定位运行中",
             "位置: ${location.latitude.formatCoord()}, ${location.longitude.formatCoord()}"
         )
-
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-            startForeground(1001, notification,
-                android.content.pm.ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION)
-        } else {
-            startForeground(1001, notification)
-        }
+        // 用两参数版本，避免 API 34 location 类型需要 FOREGROUND_SERVICE_LOCATION 权限
+        startForeground(1001, notification)
 
         // 启用 mock provider
         LocationUtils.enableMockProvider(this)
