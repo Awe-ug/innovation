@@ -41,7 +41,7 @@
                 android:layout_width="40dp"
                 android:layout_height="40dp"
                 android:padding="8dp"
-                android:src="@android:drawable/ic_menu_search"
+                android:src="@drawable/ic_search"
                 app:tint="@color/colorPrimary" />
 
         </LinearLayout>
@@ -61,7 +61,7 @@
             android:layout_height="wrap_content"
             android:layout_gravity="bottom|end"
             android:layout_margin="16dp"
-            android:src="@android:drawable/ic_menu_mylocation"
+            android:src="@drawable/ic_mylocation"
             app:tint="@android:color/white" />
 
         <!-- 确认面板 -->
@@ -114,7 +114,7 @@
         android:insetBottom="0dp"
         android:padding="12dp"
         android:text=""
-        app:icon="@android:drawable/ic_menu_revert"
+        app:icon="@drawable/ic_revert"
         style="@style/Widget.MaterialComponents.Button.TextButton"
         android:layout_gravity="top|start"
         app:iconTint="@color/colorPrimary" />
