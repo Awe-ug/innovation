@@ -12,7 +12,7 @@
 
     <!-- 前台服务权限 -->
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
-    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+    <!-- FOREGROUND_SERVICE_LOCATION 仅 Android 14+ 存在，低版本设备不声明，避免 PackageParser 崩溃 -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
     <!-- 悬浮窗权限（摇杆功能需要） -->
@@ -73,15 +73,13 @@
         <service
             android:name=".service.MockLocationService"
             android:enabled="true"
-            android:exported="false"
-            android:foregroundServiceType="location" />
+            android:exported="false" />
 
         <!-- 悬浮摇杆服务 -->
         <service
             android:name=".service.JoystickService"
             android:enabled="true"
-            android:exported="false"
-            android:foregroundServiceType="location" />
+            android:exported="false" />
 
         <!-- Google Maps API Key -->
         <meta-data
