@@ -120,12 +120,7 @@ class JoystickService : Service() {
             val notification = com.fakelocation.app.utils.NotificationHelper.buildNotification(
                 this, "摇杆运行中", "拖动摇杆控制位置移动"
             )
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-                startForeground(2001, notification,
-                    android.content.pm.ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION)
-            } else {
-                startForeground(2001, notification)
-            }
+            startForeground(2001, notification)
 
             joystickView = LayoutInflater.from(this).inflate(R.layout.view_joystick, null)
             handleCircle = joystickView?.findViewById(R.id.handleCircle)
