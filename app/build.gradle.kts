@@ -63,9 +63,8 @@ dependencies {
     implementation("com.google.android.gms:play-services-maps:18.2.0")
     implementation("com.google.android.gms:play-services-location:21.1.0")
 
-    // Material Design
+    // Material Design (vectordrawable 已内置)
     implementation("com.google.android.material:material:1.11.0")
-    implementation("androidx.vectordrawable:vectordrawable:1.7.0")
 
     // 测试
     testImplementation("junit:junit:4.13.2")
