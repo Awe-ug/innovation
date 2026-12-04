@@ -65,6 +65,7 @@ dependencies {
 
     // Material Design
     implementation("com.google.android.material:material:1.11.0")
+    implementation("androidx.vectordrawable:vectordrawable:1.7.0")
 
     // 测试
     testImplementation("junit:junit:4.13.2")
